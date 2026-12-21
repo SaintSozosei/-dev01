@@ -28,4 +28,3 @@ A 3D Plague Inc.-style macro-strategy & text-based infection RPG set on a 7-hexa
 - `Assets/` — C# gameplay/UI/Editor scripts (`UmbraReachBuildScript.cs`, `UmbraReachPlagueBuilder.cs`), scenes, imported GLBs, URP Volume profiles, procedural UI theme, and fonts.
 - `ArtSource/` — Original Blender `.blend` scene, Day/Eclipse `.glb` exports, `hex_layout.json`, modular props, and renders.
 - `docs/` — Presentation PDF (`UmbraReach_Presentation.pdf`), `GDD.md`, and setup notes.
-- `refs/` — Look-dev reference renders.
