@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8509767d5605a3d8cb8df5945c093b34, type: 3}
+  m_Name: ShuttleStats
+  m_EditorClassIdentifier: Assembly-CSharp::UmbraReach.Data.ShuttleStats
+  flightHeight: 16
+  baseSpeed: 8
+  boostMultiplier: 1.6
+  acceleration: 30
+  boostEnergyPerSecond: 3
+  maxYawRateDegPerSec: 540
+  maxRollAngle: 25
+  maxPitchAngle: 8
+  hoverAmplitude: 0.15
+  hoverFrequency: 0.8
+  wallThudSpeedThreshold: 6
+  droneHitEnergyDamage: 8
+  droneKnockbackImpulse: 6
+  swarmHitO2Damage: 6
+  invulnerabilityDuration: 1
+  minBounds: {x: -60, y: -80}
+  maxBounds: {x: 60, y: 80}
+  boundaryWarningMargin: 6

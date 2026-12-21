@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67f8976a794710f659ac185d354e6492, type: 3}
+  m_Name: Difficulty_Commander
+  m_EditorClassIdentifier: Assembly-CSharp::UmbraReach.Data.DifficultyProfile
+  tier: 2
+  displayName: Commander
+  summary: "High O2 drain \xB7 Faster Bloom \xB7 Drones outrun base shuttle speed."
+  startingO2: 100
+  startingEnergy: 45
+  o2DrainMultiplier: 1.3
+  bloomSpreadBaseRate: 0.55
+  wardenPatrolSpeed: 6
+  wardenChaseSpeed: 9
+  swarmChaseSpeed: 8
+  ventActiveDuration: 4
+  ventOffDuration: 3
+  eclipseDuration: 60
+  lateEclipseDuration: 75

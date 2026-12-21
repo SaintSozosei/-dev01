@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67f8976a794710f659ac185d354e6492, type: 3}
+  m_Name: Difficulty_Colonist
+  m_EditorClassIdentifier: Assembly-CSharp::UmbraReach.Data.DifficultyProfile
+  tier: 1
+  displayName: Colonist
+  summary: Intended survival balance. Standard drain, Bloom spread, and drones.
+  startingO2: 100
+  startingEnergy: 60
+  o2DrainMultiplier: 1
+  bloomSpreadBaseRate: 0.4
+  wardenPatrolSpeed: 5
+  wardenChaseSpeed: 7.5
+  swarmChaseSpeed: 6.5
+  ventActiveDuration: 3
+  ventOffDuration: 4
+  eclipseDuration: 60
+  lateEclipseDuration: 75
